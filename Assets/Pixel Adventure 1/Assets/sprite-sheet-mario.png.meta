@@ -1,0 +1,2100 @@
+fileFormatVersion: 2
+guid: 1d148702b2b6b2a4b9ade5fdad0fddae
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sprite-sheet-mario_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 314.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -17.45, y: -13.333313}
+        - {x: -9.450001, y: -2.333313}
+        - {x: -12.450001, y: 2.666687}
+        - {x: -12.450001, y: 9.666687}
+        - {x: -7.450001, y: 13.666687}
+        - {x: -3.4500008, y: 15.666687}
+        - {x: 2.5499992, y: 16.666687}
+        - {x: 13.549999, y: 14.666687}
+        - {x: 13.549999, y: -13.333313}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f84cadc9b7fb6246a7f6aff2260404a
+      internalID: 1493747614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 314.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f30f4969def8cf44815387e73b2bcd6
+      internalID: 2120036285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_2
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 314.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2726178df11058a4680444886b1dce87
+      internalID: -1326226467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_3
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 314.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b44c953fb55cec468ab0dd9e23af4f6
+      internalID: -833336994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_4
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 314.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6baad91d9cb023b4b8b4d8105c821753
+      internalID: 1477868357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_5
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 314.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a1b022e8bab2b84ba027dfc3f3387fa
+      internalID: -2035198427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_6
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 314.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6773a820c02d4242afc3d4101897cc9
+      internalID: 1546546161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_7
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 314.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 820645477d8a64f40b0440b308399c8f
+      internalID: 725194503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_8
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 314.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6727268d5499b574eb43f6d4d7f3a21d
+      internalID: 322187696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_9
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 314.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fb9daa6c549c634f8ae5f4ac3edb258
+      internalID: 1443858903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 275.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7178466a11bdb0646b907c2bf7326c14
+      internalID: 475772043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 275.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdef82085ca07cb41955e7829c44364d
+      internalID: 862669678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_12
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 275.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70ac8bb7df0e0754a83a5f32fcd5dfca
+      internalID: 1835217371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_13
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 275.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89944a55059da3f479edabe31c5008c2
+      internalID: 384874642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_14
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 275.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26568457979957041861d0697819c0af
+      internalID: -865466647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_15
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 275.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 745a9f87e511aa64695572e483f12dec
+      internalID: -122167021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_16
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 275.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30d8fc8a89ae788458a785ef5b4535ef
+      internalID: -1110248181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_17
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 275.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ae926d79413a18408a1f2caf346c3a8
+      internalID: -1342673861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_18
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 275.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ae51dbc49503494887ee88bb1cfb5ec
+      internalID: 762823645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_19
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 275.66666
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf6525a65897e324bb9074adbdccb945
+      internalID: 1164783597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 236.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e838b78b4f12a443a2f4efde6393129
+      internalID: -1357262092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_21
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 236.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2b909fcbc3c68341926bb9361b75501
+      internalID: -1878007070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_22
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 236.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b55edf69ea051449bd838b760632eff
+      internalID: 1952704754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_23
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 236.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c3ecce2189ea174995f64872601ca96
+      internalID: 1746411948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_24
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 236.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e17df889c0564c3449fd62f67dc75416
+      internalID: 2005843273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_25
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 236.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eee5279e98f002747a68fc90278a2535
+      internalID: 179327190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_26
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 236.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64ed8c38cb3e75f4593d62f1252613b2
+      internalID: -603982015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_27
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 236.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6afc50b491b3a854b80d3949e9803158
+      internalID: -360253538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_28
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 236.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6939de080eed0a04dabffc99e3c3c7a6
+      internalID: 916608497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_29
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 236.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9528c583a01fc6428cc9d0f604043c9
+      internalID: -1337943499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 197.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c705a2b3b431a644da6b58f9148ddbe3
+      internalID: 710773183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_31
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 197.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc2761e47aba7a047a6026b30331ba8b
+      internalID: 1585423335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_32
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 197.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8821d9bed0e82b742ae1323c233771fd
+      internalID: -313732843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_33
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 197.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d328822fefe76554d920c612d64daeec
+      internalID: -1909618301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_34
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 197.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 487f714e4ba8e784791cb4cfa37785a7
+      internalID: 625800465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_35
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 197.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 727287dc57e494144bfe5e36653a2ea3
+      internalID: -5048500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_36
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 197.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d1d3cdf798a6ad44900f168975a4c29
+      internalID: 964547303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_37
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 197.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cde78d68fbd4914d8911ae628e97926
+      internalID: -440924961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_38
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 197.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d039d965589a5c346b340d267314a3a5
+      internalID: 270838709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_39
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 197.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ee33bde8c89404468afb06441194a6a
+      internalID: 172306394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 158.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 311467da414d118468d0362c7e4e1d14
+      internalID: 1074392938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_41
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 158.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f26bcfcbed2d17499a53db71c000084
+      internalID: -1025687454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_42
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 158.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ce0597647ff8ef4185596d0a54a7618
+      internalID: -1975258733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_43
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 158.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e751ce9a26cefbf4394391795a2cda01
+      internalID: 1815520862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_44
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 158.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53ad5ea4698df1d4b8ff7ae5cbf286f4
+      internalID: -1880963828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_45
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 158.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea2b67a239501df489c29eb5cec974fe
+      internalID: -1316483415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_46
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 158.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b2e5010cb15ce447a0f648822003f17
+      internalID: 298281748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_47
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 158.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60576be6e2d8a7e4c959141a5cc74ccb
+      internalID: -704299383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_48
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 158.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a90bed6ccacf40149a9a8726b063c828
+      internalID: 4338440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_49
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 158.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 664085fec03f9734ba53f33aa1da8896
+      internalID: 368571207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 119.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 199050d51c8904e43a3506eca234c35a
+      internalID: -1141137623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_51
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 119.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c8967c4504880947aff8cf974365da2
+      internalID: 1523343529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_52
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 119.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e044438e427057428c16611ffd974cd
+      internalID: 374003538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_53
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 119.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afeb46afe604fc141a227174c4a69434
+      internalID: -1514133275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_54
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 119.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f839233e344339c4ba259d8b5f34f3a5
+      internalID: 2081383770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_55
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 119.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68bddfb4fa5554d40ac2abb21600bf91
+      internalID: 111452808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_56
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 119.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6ee67d2bd7ea664082aa9750ba2ac72
+      internalID: -1225632795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_57
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 119.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f4c115c66699fc4c9b2ed94f4f42fc7
+      internalID: 926915422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_58
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 119.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c242661d661264799dcec231030933
+      internalID: -769082510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_59
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 119.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fe7eadf5e0fdf74fa931b644296d27a
+      internalID: -336202559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43ece664f0caa24ba58d9bb450f23c0
+      internalID: 1045742068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_61
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 80.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b50ee757892e3e64a9a7a4823a414b2d
+      internalID: 1641534958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_62
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 80.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f45d5e7eeeaa5044a71086b633f4577
+      internalID: -1557969447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_63
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 80.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23399384041b2184da37326c86e58dab
+      internalID: 1399204299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_64
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 80.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6600fbb653feacc46b3a06f74b07e491
+      internalID: 1192776545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_65
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 80.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afa50e06b31b21e4192ed9220f4b47cc
+      internalID: -1968629916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_66
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 80.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 546e8619b903b314b81fa702d31e02b3
+      internalID: 1847964984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_67
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 80.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b1adc0b85fc85246a6eebe16fe71362
+      internalID: -1196415547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_68
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 80.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec7fdfb726b6b2b498ab6a1847cd8b5d
+      internalID: 1034257629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_69
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 80.66667
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91ff5be41844f1e4096172c9db3ca2e2
+      internalID: -1575107031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 41.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3be4ede7156f3f45883c2b20256edaf
+      internalID: 1916594036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_71
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 41.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0456837828ded6447901597397d959fe
+      internalID: -1564882672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_72
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 41.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b93ffff2f0f2a404c8635a66ef938600
+      internalID: -631209454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_73
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 41.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3060df4a7ffea0d46a34ea474f09415a
+      internalID: -1683527478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_74
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 41.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6df4f6b84a6bd04ea0b878ae18d2168
+      internalID: 781949391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_75
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 41.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb034d1597e4b1245b01e19e7aa0c7be
+      internalID: 421917228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_76
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 41.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 444584e951112c24480c5cc8776098f7
+      internalID: -1082268382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_77
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 41.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ada22d224915c664684feb37d8816a6c
+      internalID: 969046821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_78
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 41.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26c2e434b5ad9d0478fe357614dc6cca
+      internalID: -1958149277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_79
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 41.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd50bab6939860c449e57179ae85885f
+      internalID: 167168043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d4cf44d4adeca428ca209e6b483b6a
+      internalID: 894887088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_81
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 2.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c92e4ff1cbda17b4483e48564ca97359
+      internalID: 1673470016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_82
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 2.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6f1ebe08c8581847871a575a9823728
+      internalID: 1293630806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_83
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 2.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bbdd39f540811a419f8feea20a5d6be
+      internalID: -603076809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_84
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 2.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366823aead93d4a41a9e50a09daccfa7
+      internalID: 2130564193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_85
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 2.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38d789af0aaaf5241a4fdf4b713d51da
+      internalID: 1587546533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_86
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 2.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4151213af69075b46b347cdc4b28cd39
+      internalID: 672644529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_87
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 2.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e1991f8294964342960b695c1ce3999
+      internalID: 844425705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_88
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 2.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375df8e2d9fe7cd4580f697436b19d0f
+      internalID: -1008357640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-sheet-mario_89
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2.666668
+        width: 38.9
+        height: 39.333332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c58d53bec8670d24196798f1e5d1b55b
+      internalID: 991423395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: f7d297279d6e6cf42a4c6974ab6d0c46
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      sprite-sheet-mario_0: 1493747614
+      sprite-sheet-mario_1: 2120036285
+      sprite-sheet-mario_10: 475772043
+      sprite-sheet-mario_11: 862669678
+      sprite-sheet-mario_12: 1835217371
+      sprite-sheet-mario_13: 384874642
+      sprite-sheet-mario_14: -865466647
+      sprite-sheet-mario_15: -122167021
+      sprite-sheet-mario_16: -1110248181
+      sprite-sheet-mario_17: -1342673861
+      sprite-sheet-mario_18: 762823645
+      sprite-sheet-mario_19: 1164783597
+      sprite-sheet-mario_2: -1326226467
+      sprite-sheet-mario_20: -1357262092
+      sprite-sheet-mario_21: -1878007070
+      sprite-sheet-mario_22: 1952704754
+      sprite-sheet-mario_23: 1746411948
+      sprite-sheet-mario_24: 2005843273
+      sprite-sheet-mario_25: 179327190
+      sprite-sheet-mario_26: -603982015
+      sprite-sheet-mario_27: -360253538
+      sprite-sheet-mario_28: 916608497
+      sprite-sheet-mario_29: -1337943499
+      sprite-sheet-mario_3: -833336994
+      sprite-sheet-mario_30: 710773183
+      sprite-sheet-mario_31: 1585423335
+      sprite-sheet-mario_32: -313732843
+      sprite-sheet-mario_33: -1909618301
+      sprite-sheet-mario_34: 625800465
+      sprite-sheet-mario_35: -5048500
+      sprite-sheet-mario_36: 964547303
+      sprite-sheet-mario_37: -440924961
+      sprite-sheet-mario_38: 270838709
+      sprite-sheet-mario_39: 172306394
+      sprite-sheet-mario_4: 1477868357
+      sprite-sheet-mario_40: 1074392938
+      sprite-sheet-mario_41: -1025687454
+      sprite-sheet-mario_42: -1975258733
+      sprite-sheet-mario_43: 1815520862
+      sprite-sheet-mario_44: -1880963828
+      sprite-sheet-mario_45: -1316483415
+      sprite-sheet-mario_46: 298281748
+      sprite-sheet-mario_47: -704299383
+      sprite-sheet-mario_48: 4338440
+      sprite-sheet-mario_49: 368571207
+      sprite-sheet-mario_5: -2035198427
+      sprite-sheet-mario_50: -1141137623
+      sprite-sheet-mario_51: 1523343529
+      sprite-sheet-mario_52: 374003538
+      sprite-sheet-mario_53: -1514133275
+      sprite-sheet-mario_54: 2081383770
+      sprite-sheet-mario_55: 111452808
+      sprite-sheet-mario_56: -1225632795
+      sprite-sheet-mario_57: 926915422
+      sprite-sheet-mario_58: -769082510
+      sprite-sheet-mario_59: -336202559
+      sprite-sheet-mario_6: 1546546161
+      sprite-sheet-mario_60: 1045742068
+      sprite-sheet-mario_61: 1641534958
+      sprite-sheet-mario_62: -1557969447
+      sprite-sheet-mario_63: 1399204299
+      sprite-sheet-mario_64: 1192776545
+      sprite-sheet-mario_65: -1968629916
+      sprite-sheet-mario_66: 1847964984
+      sprite-sheet-mario_67: -1196415547
+      sprite-sheet-mario_68: 1034257629
+      sprite-sheet-mario_69: -1575107031
+      sprite-sheet-mario_7: 725194503
+      sprite-sheet-mario_70: 1916594036
+      sprite-sheet-mario_71: -1564882672
+      sprite-sheet-mario_72: -631209454
+      sprite-sheet-mario_73: -1683527478
+      sprite-sheet-mario_74: 781949391
+      sprite-sheet-mario_75: 421917228
+      sprite-sheet-mario_76: -1082268382
+      sprite-sheet-mario_77: 969046821
+      sprite-sheet-mario_78: -1958149277
+      sprite-sheet-mario_79: 167168043
+      sprite-sheet-mario_8: 322187696
+      sprite-sheet-mario_80: 894887088
+      sprite-sheet-mario_81: 1673470016
+      sprite-sheet-mario_82: 1293630806
+      sprite-sheet-mario_83: -603076809
+      sprite-sheet-mario_84: 2130564193
+      sprite-sheet-mario_85: 1587546533
+      sprite-sheet-mario_86: 672644529
+      sprite-sheet-mario_87: 844425705
+      sprite-sheet-mario_88: -1008357640
+      sprite-sheet-mario_89: 991423395
+      sprite-sheet-mario_9: 1443858903
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
