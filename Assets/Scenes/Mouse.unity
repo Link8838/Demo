@@ -257,13 +257,11 @@ GameObject:
   m_Component:
   - component: {fileID: 506238293}
   - component: {fileID: 506238292}
-  - component: {fileID: 506238294}
   - component: {fileID: 506238295}
-  - component: {fileID: 506238296}
-  - component: {fileID: 506238297}
   - component: {fileID: 506238298}
   - component: {fileID: 506238299}
   - component: {fileID: 506238300}
+  - component: {fileID: 506238301}
   m_Layer: 0
   m_Name: Torreta
   m_TagString: Untagged
@@ -338,19 +336,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &506238294
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 506238291}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 194eeafb84e240d4a8a712420814325c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  speed: 1
 --- !u!114 &506238295
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -364,37 +349,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speed: 1
---- !u!114 &506238296
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 506238291}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 18d40857176b9b642aad9c9798836739, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  speed: 5
---- !u!114 &506238297
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 506238291}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 144446e8bd0e8ad4384932fafcd02d6e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  startX: 0
-  startY: 0
-  isHeld: 0
-  sr: {fileID: 506238292}
-  original: {r: 0, g: 0, b: 0, a: 0}
-  over: {r: 1, g: 0, b: 0, a: 1}
 --- !u!50 &506238298
 Rigidbody2D:
   serializedVersion: 4
@@ -446,6 +400,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   bala: {fileID: 2856100959634884397, guid: 9de48aab4d14b89468a4f9680228c67c, type: 3}
   padre: {fileID: 150694462}
+  entreDisparos: 2
+  tSigDis: 0
+--- !u!114 &506238301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 506238291}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7d147acff4d9ff43b0a7d831ccc5c71, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bala: {fileID: 8026212985636209439, guid: 9de48aab4d14b89468a4f9680228c67c, type: 3}
   entreDisparos: 2
   tSigDis: 0
 --- !u!1 &1815001128
